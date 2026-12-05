@@ -67,7 +67,7 @@ git submodule update --init --recursive
 powershell -ExecutionPolicy Bypass -File .\tools\setup.ps1
 ```
 
-指定生成器或 CMake 路径：
+`build.ps1` 会自动从 PATH、CMake 安装目录、Visual Studio 和 ESP-IDF 工具目录中查找 CMake。也可以手动指定生成器或 CMake 路径：
 
 ```powershell
 .\build.ps1 -Generator "Visual Studio 17 2022"
